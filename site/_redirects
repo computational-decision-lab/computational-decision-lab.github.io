@@ -1,3 +1,7 @@
 # Netlify redirects
 # Automatically generated
 # Documentation: https://docs.netlify.com/routing/redirects/
+/projects/bear-repair-research /projects/bear-repair-evidence/
+/projects/mining-continuity-simulation /projects/mining-continuity-concentration/
+/projects/blockspace-allocation-benchmark /projects/transaction-dependency-allocation/
+/projects/epv-tmlr /projects/epv/
