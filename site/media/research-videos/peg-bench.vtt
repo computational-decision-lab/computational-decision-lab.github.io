@@ -1,16 +1,16 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.400
-Six panels. LightGBM leads the forecast score in all six.
+00:00:00.000 --> 00:00:02.500
+LightGBM leads all six forecasts.
 
-00:00:02.400 --> 00:00:05.000
-Replay adds position limits and a modeled cost of three basis points.
+00:00:02.500 --> 00:00:05.000
+Replay adds costs and position limits.
 
-00:00:05.000 --> 00:00:08.700
-Four after-cost leaders change to Kairos-64. Two remain with LightGBM.
+00:00:05.000 --> 00:00:08.500
+Kairos-64 leads four panels after costs.
 
-00:00:08.700 --> 00:00:11.500
-Time horizons are seconds. Exploratory Volume horizons count order-book depletion bars and include cancellations.
+00:00:08.500 --> 00:00:11.500
+Volume panels are exploratory.
 
 00:00:11.500 --> 00:00:14.000
-Historical model comparisons do not establish statistical superiority or live profitability.
+Live profitability remains unknown.

@@ -1,13 +1,13 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.000
-A replacement policy changes the environment it will encounter.
+00:00:00.000 --> 00:00:02.800
+A policy can change its environment.
 
-00:00:03.000 --> 00:00:06.700
-In MetaDrive, the selected deployment gain estimate is +1.89 across two queries.
+00:00:02.800 --> 00:00:06.500
+In MetaDrive, estimated gain was +1.89.
 
-00:00:06.700 --> 00:00:10.000
-Its 95 percent interval is −1.29 to +5.49. The interval crosses zero.
+00:00:06.500 --> 00:00:09.800
+The 95% interval ran from −1.29 to +5.49.
 
-00:00:10.000 --> 00:00:12.000
-The benefit of switching policy remains unresolved.
+00:00:09.800 --> 00:00:12.000
+The gain remains uncertain.
