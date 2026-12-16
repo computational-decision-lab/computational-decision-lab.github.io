@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software Repair and Founder Tools |</title><link>https://computational-decision-lab.github.io/tags/software-repair-and-founder-tools/</link><atom:link href="https://computational-decision-lab.github.io/tags/software-repair-and-founder-tools/index.xml" rel="self" type="application/rss+xml"/><description>Software Repair and Founder Tools</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://computational-decision-lab.github.io/media/icon_hu_1c0e9cb08cfb822a.png</url><title>Software Repair and Founder Tools</title><link>https://computational-decision-lab.github.io/tags/software-repair-and-founder-tools/</link></image><item><title>Global Founder Stack</title><link>https://computational-decision-lab.github.io/projects/global-founder-stack/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>https://computational-decision-lab.github.io/projects/global-founder-stack/</guid><description>&lt;nav class="lab-project-context" aria-label="Project navigation"&gt;
 &lt;a href="https://computational-decision-lab.github.io/projects/"&gt;All projects&lt;/a&gt;
 &lt;span aria-hidden="true"&gt;/&lt;/span&gt;
-&lt;a href="https://computational-decision-lab.github.io/projects/#verification-and-tools-tools"&gt;Verification and decision tools&lt;/a&gt;
+&lt;a href="https://computational-decision-lab.github.io/projects/#verification-and-tools-tools"&gt;Evidence, provenance and system assurance&lt;/a&gt;
 &lt;span class="lab-project-role"&gt;Tool · Applied decision support&lt;/span&gt;
 &lt;/nav&gt;&lt;figure class="lab-project-cover"&gt;
 &lt;img src="https://computational-decision-lab.github.io/media/project-figures/global-founder-stack/cover.webp" width="1440" height="540" alt="Global Founder Stack concept illustration." fetchpriority="high"&gt;
@@ -66,7 +66,7 @@
 &lt;/ol&gt;</description></item><item><title>BEAR Repair Research</title><link>https://computational-decision-lab.github.io/projects/bear-repair-evidence/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://computational-decision-lab.github.io/projects/bear-repair-evidence/</guid><description>&lt;nav class="lab-project-context" aria-label="Project navigation"&gt;
 &lt;a href="https://computational-decision-lab.github.io/projects/"&gt;All projects&lt;/a&gt;
 &lt;span aria-hidden="true"&gt;/&lt;/span&gt;
-&lt;a href="https://computational-decision-lab.github.io/projects/#verification-and-tools-research"&gt;Verification and decision tools&lt;/a&gt;
+&lt;a href="https://computational-decision-lab.github.io/projects/#verification-and-tools-research"&gt;Evidence, provenance and system assurance&lt;/a&gt;
 &lt;span class="lab-project-role"&gt;Evidence study&lt;/span&gt;
 &lt;/nav&gt;&lt;figure class="lab-project-cover"&gt;
 &lt;img src="https://computational-decision-lab.github.io/media/project-figures/bear-repair-evidence/cover.webp" width="1440" height="540" alt="BEAR Repair Research concept illustration." fetchpriority="high"&gt;
