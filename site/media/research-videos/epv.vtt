@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.700
+MiniWoB met the registered risk target under its held-out test.
+
+00:00:02.700 --> 00:00:06.700
+AgentDojo: 19 of 90 clusters authorized. The protocol required at least 40.
+
+00:00:06.700 --> 00:00:10.800
+Zero violations were observed. The one-sided 95 percent upper risk bound was 14.6 percent, above the 10 percent limit.
+
+00:00:10.800 --> 00:00:14.000
+Coverage and the risk bound are separate tests of transfer.

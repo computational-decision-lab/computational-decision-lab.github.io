@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.700
+Equal transaction sizes. Four block slots.
+
+00:00:02.700 --> 00:00:06.700
+With individual fee-rate selection, unrelated transactions wait +0.583 scheduled blocks versus Bitcoin Core.
+
+00:00:06.700 --> 00:00:10.100
+With ancestor packages, the difference is −0.042 scheduled blocks.
+
+00:00:10.100 --> 00:00:12.000
+The rule redistributes waiting time across transaction classes.

@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.200
+A passing check may run on the wrong file or skip the assertion that matters.
+
+00:00:02.200 --> 00:00:06.600
+64 designed fixtures: 16 supported positives retained and 36 mechanical faults rejected.
+
+00:00:06.600 --> 00:00:10.100
+Eight semantic counterexamples were accepted. Four valid helper-based cases were deferred.
+
+00:00:10.100 --> 00:00:14.000
+Controlled fixtures are not real repair rates. A separate evaluation tests whether the patch fixes the problem.
