@@ -1,0 +1,1 @@
+(()=>{function o(){if(location.hash!=="#mining-comparison")return;let i=document.getElementById("mining-comparison"),n=i?.closest(".lab-editorial-mining");n&&!n.open&&(n.open=!0,requestAnimationFrame(()=>i.scrollIntoView()))}o();window.addEventListener("hashchange",o);})();
