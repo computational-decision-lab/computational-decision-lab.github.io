@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Agent Authorization and Control |</title><link>https://computational-decision-lab.github.io/tags/agent-authorization-and-control/</link><atom:link href="https://computational-decision-lab.github.io/tags/agent-authorization-and-control/index.xml" rel="self" type="application/rss+xml"/><description>Agent Authorization and Control</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 20 Aug 2026 00:00:00 +0000</lastBuildDate><image><url>https://computational-decision-lab.github.io/media/icon_hu_1c0e9cb08cfb822a.png</url><title>Agent Authorization and Control</title><link>https://computational-decision-lab.github.io/tags/agent-authorization-and-control/</link></image><item><title>PIVOT</title><link>https://computational-decision-lab.github.io/projects/pivot/</link><pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate><guid>https://computational-decision-lab.github.io/projects/pivot/</guid><description>&lt;nav class="lab-project-context" aria-label="Project navigation"&gt;
 &lt;a href="https://computational-decision-lab.github.io/projects/"&gt;All projects&lt;/a&gt;
 &lt;span aria-hidden="true"&gt;/&lt;/span&gt;
-&lt;a href="https://computational-decision-lab.github.io/projects/#agent-control"&gt;Agent authority and control&lt;/a&gt;
+&lt;a href="https://computational-decision-lab.github.io/projects/#agent-control-research"&gt;AI agent authority and control&lt;/a&gt;
 &lt;span class="lab-project-role"&gt;Adaptive policy evaluation&lt;/span&gt;
 &lt;/nav&gt;
 &lt;div class="lab-study-status"&gt;
@@ -121,7 +121,7 @@
 &lt;/ul&gt;</description></item><item><title>ReflexGuard</title><link>https://computational-decision-lab.github.io/projects/reflexguard/</link><pubDate>Sun, 09 Aug 2026 00:00:00 +0000</pubDate><guid>https://computational-decision-lab.github.io/projects/reflexguard/</guid><description>&lt;nav class="lab-project-context" aria-label="Project navigation"&gt;
 &lt;a href="https://computational-decision-lab.github.io/projects/"&gt;All projects&lt;/a&gt;
 &lt;span aria-hidden="true"&gt;/&lt;/span&gt;
-&lt;a href="https://computational-decision-lab.github.io/projects/#agent-control"&gt;Agent authority and control&lt;/a&gt;
+&lt;a href="https://computational-decision-lab.github.io/projects/#agent-control-research"&gt;AI agent authority and control&lt;/a&gt;
 &lt;span class="lab-project-role"&gt;Supervisory demonstration&lt;/span&gt;
 &lt;/nav&gt;&lt;figure class="lab-project-cover"&gt;
 &lt;img src="https://computational-decision-lab.github.io/media/project-figures/reflexguard/cover.webp" width="1440" height="540" alt="ReflexGuard concept illustration." fetchpriority="high"&gt;
@@ -203,7 +203,7 @@
 &lt;/ul&gt;</description></item><item><title>EPV · Statistical Execution Authority</title><link>https://computational-decision-lab.github.io/projects/epv/</link><pubDate>Sun, 02 Aug 2026 00:00:00 +0000</pubDate><guid>https://computational-decision-lab.github.io/projects/epv/</guid><description>&lt;nav class="lab-project-context" aria-label="Project navigation"&gt;
 &lt;a href="https://computational-decision-lab.github.io/projects/"&gt;All projects&lt;/a&gt;
 &lt;span aria-hidden="true"&gt;/&lt;/span&gt;
-&lt;a href="https://computational-decision-lab.github.io/projects/#agent-control"&gt;Agent authority and control&lt;/a&gt;
+&lt;a href="https://computational-decision-lab.github.io/projects/#agent-control-research"&gt;AI agent authority and control&lt;/a&gt;
 &lt;span class="lab-project-role"&gt;Statistical method&lt;/span&gt;
 &lt;/nav&gt;
 &lt;div class="lab-study-status"&gt;
@@ -325,7 +325,7 @@
 &lt;/ul&gt;</description></item><item><title>LATTICE-Control</title><link>https://computational-decision-lab.github.io/projects/lattice/</link><pubDate>Sun, 02 Aug 2026 00:00:00 +0000</pubDate><guid>https://computational-decision-lab.github.io/projects/lattice/</guid><description>&lt;nav class="lab-project-context" aria-label="Project navigation"&gt;
 &lt;a href="https://computational-decision-lab.github.io/projects/"&gt;All projects&lt;/a&gt;
 &lt;span aria-hidden="true"&gt;/&lt;/span&gt;
-&lt;a href="https://computational-decision-lab.github.io/projects/#agent-control"&gt;Agent authority and control&lt;/a&gt;
+&lt;a href="https://computational-decision-lab.github.io/projects/#agent-control-research"&gt;AI agent authority and control&lt;/a&gt;
 &lt;span class="lab-project-role"&gt;Control experiment&lt;/span&gt;
 &lt;/nav&gt;&lt;figure class="lab-project-cover"&gt;
 &lt;img src="https://computational-decision-lab.github.io/media/project-figures/lattice/cover.webp" width="1440" height="540" alt="LATTICE-Control concept illustration." fetchpriority="high"&gt;
@@ -397,7 +397,7 @@
 &lt;/ul&gt;</description></item><item><title>FinAuth-Audit</title><link>https://computational-decision-lab.github.io/projects/finanth-audit/</link><pubDate>Sun, 19 Jul 2026 00:00:00 +0000</pubDate><guid>https://computational-decision-lab.github.io/projects/finanth-audit/</guid><description>&lt;nav class="lab-project-context" aria-label="Project navigation"&gt;
 &lt;a href="https://computational-decision-lab.github.io/projects/"&gt;All projects&lt;/a&gt;
 &lt;span aria-hidden="true"&gt;/&lt;/span&gt;
-&lt;a href="https://computational-decision-lab.github.io/projects/#agent-control"&gt;Agent authority and control&lt;/a&gt;
+&lt;a href="https://computational-decision-lab.github.io/projects/#agent-control-research"&gt;AI agent authority and control&lt;/a&gt;
 &lt;span class="lab-project-role"&gt;Authorization benchmark&lt;/span&gt;
 &lt;/nav&gt;
 &lt;div class="lab-study-status"&gt;
