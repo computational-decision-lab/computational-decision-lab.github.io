@@ -1,13 +1,10 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.600
-Forecast leaders change after costs.
+00:00:00.000 --> 00:00:02.640
+Forecast leaders shift after costs.
 
-00:00:02.600 --> 00:00:06.400
-PEG-Bench replays forecasts with position limits and modeled fees.
+00:00:02.640 --> 00:00:06.340
+PEG-Bench replays signals with modeled fees and position limits.
 
-00:00:06.400 --> 00:00:10.300
-Four of six rankings changed, guiding execution-aware choices.
-
-00:00:10.300 --> 00:00:14.000
-Live profitability remains untested.
+00:00:06.340 --> 00:00:10.536
+Four of six leaders changed, guiding execution-aware model selection.

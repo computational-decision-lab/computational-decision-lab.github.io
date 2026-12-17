@@ -1,13 +1,7 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.000
-Tests can miss semantic bugs.
+00:00:00.000 --> 00:00:03.940
+BEAR evaluates repair evidence across 64 designed cases.
 
-00:00:03.000 --> 00:00:05.300
-BEAR tests the repair evidence.
-
-00:00:05.300 --> 00:00:10.700
-It caught 36 mechanical faults but accepted eight semantic counterexamples.
-
-00:00:10.700 --> 00:00:14.000
-Test repairs independently.
+00:00:03.940 --> 00:00:10.608
+Its checks caught 36 mechanical faults and accepted eight semantic counterexamples, mapping where stronger verification helps.

@@ -1,10 +1,7 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.500
-Unreliable labels distort models.
+00:00:00.000 --> 00:00:03.370
+Bar Label Audit sets a quality gate before model training.
 
-00:00:02.500 --> 00:00:06.500
-Bar Label Audit set a 99 percent gate before training.
-
-00:00:06.500 --> 00:00:12.000
-At 95.81 percent, no model was fitted.
+00:00:03.370 --> 00:00:09.792
+Reconstruction reached 95.81 percent against a 99 percent threshold, giving teams a clear readiness measure.

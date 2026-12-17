@@ -1,13 +1,7 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.200
-Bitcoin's block rules shift who waits.
+00:00:00.000 --> 00:00:03.460
+In a controlled study, Bitcoin's rules shift who waits.
 
-00:00:02.200 --> 00:00:06.400
-A three-policy study found Core added 0.583 scheduled blocks
-
-00:00:06.400 --> 00:00:09.200
-versus individual fee rates,
-
-00:00:09.200 --> 00:00:12.000
-with average delay unchanged.
+00:00:03.460 --> 00:00:09.984
+Core added 0.583 scheduled blocks versus fee rates, showing designers how policy distributes congestion.

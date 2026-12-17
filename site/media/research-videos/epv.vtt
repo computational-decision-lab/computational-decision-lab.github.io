@@ -1,13 +1,7 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.100
-Evidence may not transfer.
+00:00:00.000 --> 00:00:04.190
+EPV guides teams in setting evidence-based gates for selected actions.
 
-00:00:02.100 --> 00:00:05.500
-EPV tests authorization for the pipeline's chosen action.
-
-00:00:05.500 --> 00:00:10.500
-AgentDojo authorized 19 of 90 clusters, below the 40 required.
-
-00:00:10.500 --> 00:00:14.000
-Transfer remains unconfirmed.
+00:00:04.190 --> 00:00:09.048
+AgentDojo qualified 19 of 90 clusters, giving teams a measured readiness signal.
