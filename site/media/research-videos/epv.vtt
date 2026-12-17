@@ -1,13 +1,13 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.200
-MiniWoB met its risk target.
+00:00:00.000 --> 00:00:02.100
+Evidence may not transfer.
 
-00:00:02.200 --> 00:00:06.500
-AgentDojo authorized 19 clusters, below the 40 required.
+00:00:02.100 --> 00:00:05.500
+EPV tests authorization for the pipeline's chosen action.
 
-00:00:06.500 --> 00:00:12.100
-Zero violations, yet the 14.6 percent upper risk bound exceeded 10 percent.
+00:00:05.500 --> 00:00:10.500
+AgentDojo authorized 19 of 90 clusters, below the 40 required.
 
-00:00:12.100 --> 00:00:14.000
+00:00:10.500 --> 00:00:14.000
 Transfer remains unconfirmed.

@@ -1,10 +1,13 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.200
-A policy can change its environment.
+00:00:00.000 --> 00:00:02.000
+Policy effects reshape the environment.
 
-00:00:02.200 --> 00:00:06.400
-In MetaDrive, the gain estimate was plus 1.89.
+00:00:02.000 --> 00:00:04.800
+PIVOT compares replacement with uniform selection.
 
-00:00:06.400 --> 00:00:12.000
-Its 95 percent interval, from minus 1.29 to plus 5.49, crosses zero.
+00:00:04.800 --> 00:00:08.700
+The gain was positive, but its interval crossed zero.
+
+00:00:08.700 --> 00:00:12.000
+Deployment benefit remains unresolved.

@@ -1,13 +1,13 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.300
-Sixteen supported checks passed.
+00:00:00.000 --> 00:00:03.000
+Tests can miss semantic bugs.
 
-00:00:02.300 --> 00:00:04.600
-All thirty-six mechanical faults were caught.
+00:00:03.000 --> 00:00:05.300
+BEAR tests the repair evidence.
 
-00:00:04.600 --> 00:00:09.900
-Eight semantic counterexamples passed, and four valid helper cases were deferred.
+00:00:05.300 --> 00:00:10.700
+It caught 36 mechanical faults but accepted eight semantic counterexamples.
 
-00:00:09.900 --> 00:00:14.000
-A separate test checks whether the repair works.
+00:00:10.700 --> 00:00:14.000
+Test repairs independently.
