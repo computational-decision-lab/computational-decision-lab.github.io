@@ -1,0 +1,17 @@
+.lab-about{--about-paragraph:clamp(1rem, 1.4vw, 1.25rem)}.lab-about .lab-about-hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--lab-gap);align-items:center}.lab-about .lab-about-hero>*{grid-column:span 6}.lab-about h1{font-size:clamp(3.4rem,7.4cqi,5.25rem);line-height:1.04;letter-spacing:-.022em;margin-block:.65rem .95rem}.lab-about h1 span{display:block;color:var(--lab-link)}.lab-about .lab-about-lede{font-size:clamp(1.125rem,1rem + .45vw,1.375rem);line-height:1.5}.lab-about .lab-about-hero{text-align:start}.lab-about .lab-about-hero p{text-wrap:balance}.lab-about .lab-about-hero .lab-about-lede{color:var(--site-ink)}.lab-about #about-purpose{max-width:72ch;margin-top:.75rem}.lab-about .lab-about-diagram{container:aboutnetwork/inline-size;padding-block:.75rem}.lab-about .lab-about-graph{display:block;width:min(100%,62rem);height:auto;margin-inline:auto;aspect-ratio:960/350;font-size:26px}.lab-about :is(.lab-about-wide,.lab-about-narrow){display:none}@container aboutnetwork (width < 50rem){.lab-about .lab-about-graph { aspect-ratio: 540 / 360; max-width: 34rem; }
+  .lab-about .lab-about-panorama { display: none; }
+  .lab-about .lab-about-wide { display: block; }
+}@container aboutnetwork (width < 30rem){.lab-about .lab-about-graph { aspect-ratio: 280 / 292; max-width: 19rem; }
+  .lab-about .lab-about-wide { display: none; }
+  .lab-about .lab-about-narrow { display: block; }
+  .lab-about .network-horizon { opacity: .3; }
+}.lab-about .lab-editorial-content>section+section{margin-top:var(--lab-section)}.lab-about h2{display:flex;align-items:center;gap:var(--lab-gap);margin-bottom:var(--lab-row)}.lab-about h2::after{content:"";flex:1;border-top:1px solid var(--lab-rule)}.lab-about .lab-about-copy p{max-width:66ch}.lab-about .lab-about-copy p+p{margin-top:var(--about-paragraph)}.lab-about .lab-about-contact-note{font-size:clamp(.875rem,.8rem + .15vw,.9375rem);line-height:1.45;color:var(--lab-muted)}.lab-about .lab-about-copy>a{display:inline-block;margin-top:var(--about-paragraph)}.lab-about .lab-about-contact-note{margin-top:.55rem}@container lab (width < 55rem){.lab-about .lab-about-hero {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--lab-row);
+    align-items: start;
+  }
+  .lab-about .lab-about-hero > * { grid-column: 1 / -1; }
+  .lab-about h1 { font-size: clamp(2.375rem, 12cqi, 3.75rem); }
+  .lab-about h1 span { display: inline; }
+  .lab-about .lab-about-diagram { margin-bottom: .5rem; }
+}
