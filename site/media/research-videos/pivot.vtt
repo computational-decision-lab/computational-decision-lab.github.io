@@ -1,13 +1,10 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.800
+00:00:00.000 --> 00:00:02.200
 A policy can change its environment.
 
-00:00:02.800 --> 00:00:06.500
-In MetaDrive, estimated gain was +1.89.
+00:00:02.200 --> 00:00:06.400
+In MetaDrive, the gain estimate was plus 1.89.
 
-00:00:06.500 --> 00:00:09.800
-The 95% interval ran from −1.29 to +5.49.
-
-00:00:09.800 --> 00:00:12.000
-The gain remains uncertain.
+00:00:06.400 --> 00:00:12.000
+Its 95 percent interval, from minus 1.29 to plus 5.49, crosses zero.

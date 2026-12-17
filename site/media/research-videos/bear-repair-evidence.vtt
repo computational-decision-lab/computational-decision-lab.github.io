@@ -1,19 +1,13 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.000
-Did the test check the repair?
+00:00:00.000 --> 00:00:02.300
+Sixteen supported checks passed.
 
-00:00:02.000 --> 00:00:04.000
-16 supported checks passed.
+00:00:02.300 --> 00:00:04.600
+All thirty-six mechanical faults were caught.
 
-00:00:04.000 --> 00:00:06.200
-All 36 mechanical faults were caught.
+00:00:04.600 --> 00:00:09.900
+Eight semantic counterexamples passed, and four valid helper cases were deferred.
 
-00:00:06.200 --> 00:00:08.200
-Eight counterexamples passed.
-
-00:00:08.200 --> 00:00:10.500
-Four helper cases were deferred.
-
-00:00:10.500 --> 00:00:14.000
-A separate test checks the repair itself.
+00:00:09.900 --> 00:00:14.000
+A separate test checks whether the repair works.

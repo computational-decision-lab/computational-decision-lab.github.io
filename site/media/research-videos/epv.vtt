@@ -1,13 +1,13 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.500
+00:00:00.000 --> 00:00:02.200
 MiniWoB met its risk target.
 
-00:00:02.500 --> 00:00:06.500
-The rule authorized 19 clusters. It needed 40.
+00:00:02.200 --> 00:00:06.500
+AgentDojo authorized 19 clusters, below the 40 required.
 
-00:00:06.500 --> 00:00:10.500
-No violations observed. The upper risk bound was 14.6%.
+00:00:06.500 --> 00:00:12.100
+Zero violations, yet the 14.6 percent upper risk bound exceeded 10 percent.
 
-00:00:10.500 --> 00:00:14.000
-The bound exceeded 10%. Transfer remains unconfirmed.
+00:00:12.100 --> 00:00:14.000
+Transfer remains unconfirmed.
