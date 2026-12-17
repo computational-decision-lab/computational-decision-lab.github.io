@@ -1,7 +1,7 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.370
-Bar Label Audit sets a quality gate before model training.
+00:00:00.000 --> 00:00:03.479
+Before fitting a model, teams must check label quality.
 
-00:00:03.370 --> 00:00:09.792
-Reconstruction reached 95.81 percent against a 99 percent threshold, giving teams a clear readiness measure.
+00:00:03.479 --> 00:00:09.240
+Bar Label Audit measured reconstruction at ninety-five point eight one percent against a ninety-nine percent gate.

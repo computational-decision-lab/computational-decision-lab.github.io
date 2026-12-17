@@ -1,7 +1,13 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.940
-BEAR evaluates repair evidence across 64 designed cases.
+00:00:00.000 --> 00:00:03.177
+Software repair checks need to catch faulty fixes.
 
-00:00:03.940 --> 00:00:10.608
-Its checks caught 36 mechanical faults and accepted eight semantic counterexamples, mapping where stronger verification helps.
+00:00:03.177 --> 00:00:05.593
+BEAR tests sixty-four cases.
+
+00:00:05.593 --> 00:00:08.375
+It rejected thirty-six mechanical faults.
+
+00:00:08.375 --> 00:00:12.672
+Eight meaning-level errors passed, directing reviewers toward deeper checks.

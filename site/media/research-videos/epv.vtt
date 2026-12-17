@@ -1,7 +1,10 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:04.190
-EPV guides teams in setting evidence-based gates for selected actions.
+00:00:00.000 --> 00:00:03.125
+Agent teams need evidence before action rollout.
 
-00:00:04.190 --> 00:00:08.760
-AgentDojo qualified 19 of 90 clusters against a 40-cluster threshold.
+00:00:03.125 --> 00:00:07.260
+EPV tests a frozen selector on ninety AgentDojo clusters.
+
+00:00:07.260 --> 00:00:12.264
+Nineteen of those qualified against a forty-cluster threshold, guiding deployment decisions.
